@@ -10,7 +10,6 @@ import StatsCounter from "@/components/site/stats-counter";
 import SectionHeading from "@/components/site/section-heading";
 import CTASection from "@/components/site/cta-section";
 import ServiceCard from "@/components/site/service-card";
-import RouteCard from "@/components/site/route-card";
 import VehicleCard from "@/components/site/vehicle-card";
 import PackageCard from "@/components/site/package-card";
 import TestimonialCard from "@/components/site/testimonial-card";
@@ -18,8 +17,8 @@ import FAQAccordion from "@/components/site/faq-accordion";
 import BlogCard from "@/components/site/blog-card";
 import HowItWorks from "@/components/site/how-it-works";
 import WhyChooseUs from "@/components/site/why-choose-us";
+import ChooseYourRide from "@/components/site/choose-your-ride";
 import { services } from "@/lib/data/services";
-import { popularRoutes } from "@/lib/data/routes";
 import { vehicles } from "@/lib/data/vehicles";
 import { packages } from "@/lib/data/packages";
 import { testimonials } from "@/lib/data/testimonials";
@@ -64,36 +63,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Popular Routes */}
-      <section className="section-py bg-secondary/30">
-        <div className="container-mx container-px">
-          <SectionHeading
-            eyebrow="Most Booked"
-            title="Popular Routes"
-            description="The routes pilgrims book most often, with transparent pricing and reliable service."
-          />
-          <motion.div
-            variants={staggerContainer}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-80px" }}
-            className="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-5"
-          >
-            {popularRoutes.map((r) => (
-              <RouteCard key={r.slug} route={r} />
-            ))}
-          </motion.div>
-          <div className="text-center mt-10">
-            <Link
-              href="/routes"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full border-2 border-emerald text-emerald font-medium text-sm hover:bg-emerald hover:text-white transition-colors"
-            >
-              View All Routes
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-        </div>
-      </section>
+      {/* Interactive Fleet & Fares */}
+      <ChooseYourRide />
 
       {/* Fleet */}
       <section className="section-py">

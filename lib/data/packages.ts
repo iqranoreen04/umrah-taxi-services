@@ -6,11 +6,30 @@ export interface Package {
   startingPrice: number;
   included: string[];
   vehicleOptions: string[];
+  priceLabel?: string;
   popular?: boolean;
   image: string;
 }
 
 export const packages: Package[] = [
+  {
+    slug: "toyota-hiace-umrah-package",
+    name: "Toyota Hiace Umrah Package",
+    idealFor: "Groups of up to 11",
+    duration: "5 transfers and tours",
+    startingPrice: 2000,
+    priceLabel: "Total",
+    included: [
+      "Madinah Airport → Madinah Hotel",
+      "Madinah Ziyarat",
+      "Madinah Hotel → Makkah Hotel",
+      "Makkah Ziyarat",
+      "Makkah Hotel → Jeddah Airport",
+    ],
+    vehicleOptions: ["2023 Toyota Hiace · 11 seats · 15–18 luggage"],
+    popular: true,
+    image: "/images/fleet/toyota-hiace.jpeg",
+  },
   {
     slug: "umrah-family-package",
     name: "Umrah Family Package",
@@ -25,7 +44,7 @@ export const packages: Package[] = [
       "Bottled water in all vehicles",
       "English & Arabic speaking drivers",
     ],
-    vehicleOptions: ["Toyota Camry", "GMC Yukon", "Hyundai Staria"],
+    vehicleOptions: ["Toyota Camry", "GMC Yukon XL", "Hyundai Staria"],
     popular: true,
     image:
       "https://images.pexels.com/photos/4173213/pexels-photo-4173213.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
@@ -43,7 +62,7 @@ export const packages: Package[] = [
       "Choice of vehicle",
       "Flight tracking",
     ],
-    vehicleOptions: ["Toyota Camry", "GMC Yukon", "Hyundai Staria", "Toyota Hiace"],
+    vehicleOptions: ["Toyota Camry", "GMC Yukon XL", "Hyundai Staria", "Toyota Hiace"],
     image:
       "https://images.pexels.com/photos/10961006/pexels-photo-10961006.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
   },
@@ -54,7 +73,7 @@ export const packages: Package[] = [
     duration: "Flexible",
     startingPrice: 2500,
     included: [
-      "Premium SUV (GMC Yukon)",
+      "Premium SUV (GMC Yukon XL)",
       "Professional chauffeur",
       "Airport meet and greet",
       "All intercity transfers",
@@ -62,7 +81,7 @@ export const packages: Package[] = [
       "Bottled water and refreshments",
       "Priority booking",
     ],
-    vehicleOptions: ["GMC Yukon", "Mercedes V-Class (on request)"],
+    vehicleOptions: ["GMC Yukon XL", "Mercedes V-Class (on request)"],
     popular: true,
     image:
       "/images/fleet/gmc-yukon.jpeg",
@@ -80,7 +99,7 @@ export const packages: Package[] = [
       "Flight tracking",
       "Meet and greet",
     ],
-    vehicleOptions: ["Toyota Camry", "GMC Yukon", "Hyundai Staria"],
+    vehicleOptions: ["Toyota Camry", "GMC Yukon XL", "Hyundai Staria"],
     image:
       "https://images.pexels.com/photos/1719490/pexels-photo-1719490.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
   },
@@ -97,7 +116,7 @@ export const packages: Package[] = [
       "Flexible timing",
       "Door-to-door service",
     ],
-    vehicleOptions: ["Toyota Camry", "GMC Yukon", "Hyundai Staria", "Toyota Hiace"],
+    vehicleOptions: ["Toyota Camry", "GMC Yukon XL", "Hyundai Staria", "Toyota Hiace"],
     image:
       "https://images.pexels.com/photos/19174886/pexels-photo-19174886.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
   },
@@ -105,16 +124,16 @@ export const packages: Package[] = [
     slug: "madinah-ziyarat-package",
     name: "Madinah Ziyarat Package",
     idealFor: "Pilgrims in Madinah",
-    duration: "3–4 hours",
+    duration: "2 hours",
     startingPrice: 200,
     included: [
       "Guided ziyarat tour",
-      "Visit Quba Mosque, Uhud, Masjid Qiblatain",
+      "Visit Quba Mosque, Mount Uhud, Seven Mosques, Ghars Well, Jumu'ah Mosque, and Masjid Qiblatain",
       "Experienced local driver",
       "Flexible timing",
       "Door-to-door service",
     ],
-    vehicleOptions: ["Toyota Camry", "GMC Yukon", "Hyundai Staria", "Toyota Hiace"],
+    vehicleOptions: ["Toyota Camry", "GMC Yukon XL", "Hyundai Staria", "Toyota Hiace", "Toyota Coaster", "Bus"],
     image:
       "https://images.pexels.com/photos/3926213/pexels-photo-3926213.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
   },

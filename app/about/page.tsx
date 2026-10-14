@@ -115,7 +115,7 @@ export default function AboutPage() {
               </h2>
               <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
-                  Marhaba Umrah Taxi Service began with a simple observation: pilgrims arriving
+                  Burhan Umrah Taxi Service began with a simple observation: pilgrims arriving
                   in Saudi Arabia for Umrah and Hajj often struggled to find
                   reliable, comfortable transportation. After long flights,
                   they faced uncertain waits, unfamiliar roads, and vehicles
@@ -125,7 +125,7 @@ export default function AboutPage() {
                   We set out to change that. Starting with a small fleet of
                   well-maintained vehicles and drivers who understood the
                   significance of the journey, we built a service focused on
-                  one thing: making every pilgrim's transportation between the
+                  one thing: making every pilgrim&apos;s transportation between the
                   holy cities as comfortable and stress-free as possible.
                 </p>
                 <p>

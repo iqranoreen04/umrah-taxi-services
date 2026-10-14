@@ -23,7 +23,7 @@ export const testimonials: Testimonial[] = [
     name: "Mohammed Khan",
     country: "Pakistan",
     rating: 5,
-    text: "Booked via WhatsApp and got a confirmation within minutes. The GMC Yukon was spacious for our family of six. Highly recommend for anyone traveling for Umrah.",
+    text: "Booked via WhatsApp and got a confirmation within minutes. The GMC Yukon XL was spacious for our family of six. Highly recommend for anyone traveling for Umrah.",
   },
   {
     name: "Sarah Abdullah",

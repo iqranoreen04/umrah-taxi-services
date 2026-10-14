@@ -135,7 +135,7 @@ export default function Hero() {
           <div className="rounded-3xl bg-white p-6 shadow-2xl border border-gold/30">
             <img
               src="/images/fleet/gmc-yukon.jpeg"
-              alt="GMC Yukon from our premium fleet"
+              alt="GMC Yukon XL from our premium fleet"
               className="w-full h-auto object-contain"
             />
             <div className="mt-4 flex items-center justify-between">
@@ -143,7 +143,7 @@ export default function Hero() {
                 <p className="text-xs uppercase tracking-wider text-muted-foreground">
                   Premium SUV
                 </p>
-                <p className="font-display text-xl font-bold">GMC Yukon</p>
+                <p className="font-display text-xl font-bold">GMC Yukon XL</p>
               </div>
               <Link
                 href="/fleet/gmc-yukon"

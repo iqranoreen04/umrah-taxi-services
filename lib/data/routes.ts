@@ -24,7 +24,7 @@ export const routes: Route[] = [
     duration: "~60–75 min",
     description:
       "Direct airport pickup from King Abdulaziz International Airport to your hotel in Makkah. Meet-and-greet service available.",
-    startingPrice: 150,
+    startingPrice: 250,
     vehicleTypes: ["Sedan", "SUV", "Van", "Minibus"],
     included: [
       "Airport meet and greet",
@@ -265,11 +265,11 @@ export const routes: Route[] = [
     from: "Madinah",
     to: "Historical Sites",
     distance: "Various",
-    duration: "~3–4 hours",
+    duration: "~2 hours",
     description:
       "Guided ziyarat tour to the significant historical and religious sites in and around Madinah with flexible timing.",
     startingPrice: 200,
-    vehicleTypes: ["Sedan", "SUV", "Van", "Minibus"],
+    vehicleTypes: ["Sedan", "SUV", "Van", "Minibus", "Bus"],
     included: [
       "Experienced local driver",
       "Flexible timing",
@@ -284,12 +284,12 @@ export const routes: Route[] = [
       {
         question: "Which sites are included in the Madinah Ziyarat tour?",
         answer:
-          "Typically includes Quba Mosque, Uhud, Masjid Qiblatain, and other significant sites. The itinerary can be customized.",
+          "Includes Quba Mosque, Mount Uhud, Seven Mosques, Ghars Well, Jumu'ah Mosque, and Masjid Qiblatain.",
       },
       {
         question: "How long does the ziyarat take?",
         answer:
-          "A typical ziyarat tour takes 3 to 4 hours, but timing is flexible and can be adjusted to your preference.",
+          "The standard Madinah Ziyarat trip takes two hours.",
       },
     ],
   },

@@ -26,7 +26,7 @@ type LanguageContextValue = {
 };
 
 const LanguageContext = createContext<LanguageContextValue | null>(null);
-const STORAGE_KEY = "marhaba-language";
+const STORAGE_KEY = "burhan-language";
 const GOOGLE_SCRIPT_ID = "google-translate-script";
 
 declare global {

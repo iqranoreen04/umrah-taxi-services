@@ -25,7 +25,7 @@ export const vehicles: Vehicle[] = [
     fuelType: "Petrol / Hybrid",
     transmission: "Automatic",
     idealFor: "Individuals, couples, and small families",
-    startingPrice: 150,
+    startingPrice: 100,
     features: [
       "Air conditioning",
       "Comfortable leather seats",
@@ -60,16 +60,16 @@ export const vehicles: Vehicle[] = [
   },
   {
     slug: "gmc-yukon",
-    name: "GMC Yukon",
+    name: "GMC Yukon XL",
     category: "Premium SUV",
     image:
       "/images/fleet/gmc-yukon.jpeg",
     passengers: 7,
-    luggage: 5,
+    luggage: 8,
     fuelType: "Petrol",
     transmission: "Automatic",
     idealFor: "Families, VIPs, and small groups",
-    startingPrice: 280,
+    startingPrice: 350,
     features: [
       "Premium leather interior",
       "Tri-zone climate control",
@@ -79,7 +79,7 @@ export const vehicles: Vehicle[] = [
       "Professional chauffeur",
     ],
     description:
-      "A premium SUV offering luxury and space for larger families or VIP travelers. The GMC Yukon provides exceptional comfort with its spacious interior and premium finishes.",
+      "A premium SUV offering luxury and space for larger families or VIP travelers. The GMC Yukon XL provides exceptional comfort with its spacious interior and premium finishes.",
   },
   {
     slug: "hyundai-staria",
@@ -87,12 +87,12 @@ export const vehicles: Vehicle[] = [
     category: "Premium Van",
     image:
       "/images/fleet/hyundai-staria.jpeg",
-    passengers: 9,
-    luggage: 8,
+    passengers: 7,
+    luggage: 10,
     fuelType: "Diesel",
     transmission: "Automatic",
     idealFor: "Large families and small groups",
-    startingPrice: 220,
+    startingPrice: 250,
     features: [
       "Spacious cabin",
       "Individual captain seats",
@@ -110,12 +110,12 @@ export const vehicles: Vehicle[] = [
     category: "Van",
     image:
       "/images/fleet/toyota-hiace.jpeg",
-    passengers: 12,
-    luggage: 10,
+    passengers: 11,
+    luggage: 15,
     fuelType: "Diesel",
     transmission: "Manual / Automatic",
     idealFor: "Groups and large families",
-    startingPrice: 200,
+    startingPrice: 350,
     features: [
       "High roof for comfort",
       "Air conditioning",
@@ -132,12 +132,12 @@ export const vehicles: Vehicle[] = [
     category: "Mini Bus",
     image:
       "/images/fleet/toyota-coaster.jpeg",
-    passengers: 22,
-    luggage: 20,
+    passengers: 17,
+    luggage: 25,
     fuelType: "Diesel",
     transmission: "Manual",
     idealFor: "Medium to large groups",
-    startingPrice: 350,
+    startingPrice: 550,
     features: [
       "High capacity seating",
       "Air conditioning",
@@ -154,12 +154,12 @@ export const vehicles: Vehicle[] = [
     category: "Bus",
     image:
       "/images/fleet/king-long-bus.jpeg",
-    passengers: 45,
-    luggage: 45,
+    passengers: 42,
+    luggage: 30,
     fuelType: "Diesel",
     transmission: "Manual",
     idealFor: "Large groups and tour operators",
-    startingPrice: 600,
+    startingPrice: 700,
     features: [
       "Full-size coach",
       "Air conditioning",

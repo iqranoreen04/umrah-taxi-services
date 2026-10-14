@@ -57,7 +57,7 @@ export const faqs: FAQ[] = [
     category: "Vehicles",
     question: "What vehicles are available?",
     answer:
-      "Our fleet includes Toyota Camry sedans, GMC Yukon SUVs, Hyundai Staria vans, Toyota Hiace vans, Toyota Coaster minibuses, and full-size buses. View our Fleet page for details.",
+      "Our fleet includes Toyota Camry sedans, GMC Yukon XL SUVs, Hyundai Staria vans, Toyota Hiace vans, Toyota Coaster minibuses, and full-size buses. View our Fleet page for details.",
   },
   {
     category: "Vehicles",

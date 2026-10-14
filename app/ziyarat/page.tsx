@@ -12,6 +12,7 @@ const tours = [
     title: "Makkah Ziyarat",
     duration: "3–4 hours",
     price: 200,
+    rates: [],
     image:
       "https://images.pexels.com/photos/19174886/pexels-photo-19174886.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
     description:
@@ -28,19 +29,27 @@ const tours = [
   {
     id: "madinah-ziyarat",
     title: "Madinah Ziyarat",
-    duration: "3–4 hours",
+    duration: "2 hours",
     price: 200,
+    rates: [
+      { vehicle: "Toyota Camry", details: "4 seats · 3 luggage", price: 200 },
+      { vehicle: "Hyundai Staria", details: "7 seats · 10 luggage", price: 250 },
+      { vehicle: "GMC Yukon XL", details: "7 seats · 8 luggage", price: 350 },
+      { vehicle: "Toyota Hiace", details: "11 seats · 15 luggage", price: 350 },
+      { vehicle: "Toyota Coaster", details: "17 seats · 25 luggage", price: 550 },
+      { vehicle: "Bus", details: "42 seats · 30 luggage", price: 700 },
+    ],
     image:
       "https://images.pexels.com/photos/3926213/pexels-photo-3926213.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
     description:
       "Visit the blessed historical sites of Madinah in a comfortable vehicle with a driver who knows the city well.",
     sites: [
       "Masjid Quba",
+      "Mount Uhud",
+      "Seven Mosques",
+      "Ghars Well",
+      "Jumu'ah Mosque",
       "Masjid al-Qiblatayn",
-      "Mount Uhud & Martyrs' Cemetery",
-      "Seven Mosques (Khandaq)",
-      "Date farms",
-      "Masjid al-Ghamama",
     ],
   },
 ];
@@ -83,6 +92,24 @@ export default function ZiyaratPage() {
                     </li>
                   ))}
                 </ul>
+                {t.rates.length > 0 && (
+                  <div className="grid sm:grid-cols-2 gap-2 mb-6">
+                    {t.rates.map((rate) => (
+                      <div
+                        key={rate.vehicle}
+                        className="flex items-center justify-between gap-3 rounded-xl border border-border bg-secondary/30 px-3 py-2.5"
+                      >
+                        <div>
+                          <div className="text-sm font-semibold">{rate.vehicle}</div>
+                          <div className="text-xs text-muted-foreground">{rate.details}</div>
+                        </div>
+                        <div className="text-sm font-bold text-emerald whitespace-nowrap">
+                          SAR {rate.price}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
                 <a
                   href={buildWhatsAppLink(`I would like to book a ${t.title} tour`)}
                   target="_blank"

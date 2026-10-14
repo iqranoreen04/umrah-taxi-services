@@ -17,7 +17,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Key factors to consider when selecting transportation for your Umrah journey, from vehicle quality to driver professionalism and booking convenience.",
     category: "Umrah Travel",
-    author: "Marhaba Umrah Taxi Team",
+    author: "Burhan Umrah Taxi Team",
     date: "2025-08-15",
     readingTime: "5 min read",
     image:
@@ -28,7 +28,7 @@ export const blogPosts: BlogPost[] = [
       "The second factor is vehicle quality. Your vehicle should be clean, air-conditioned, and well-maintained. For long intercity journeys like Makkah to Madinah, comfort matters greatly. Make sure the vehicle has enough space for your luggage and your entire group.",
       "The third factor is driver professionalism. Your driver should be experienced, respectful, and able to communicate in a language you understand. They should know the routes well and be willing to stop for prayer or rest when you need.",
       "Finally, consider booking convenience. The best services offer multiple ways to book, including WhatsApp, online forms, and phone calls. Transparent pricing with no hidden fees is also essential. Always ask for a quote before confirming.",
-      "At Marhaba Umrah Taxi Service, we strive to meet all these standards. Our fleet is well-maintained, our drivers are experienced, and our booking process is designed to be as simple as possible. We invite you to experience the difference.",
+      "At Burhan Umrah Taxi Service, we strive to meet all these standards. Our fleet is well-maintained, our drivers are experienced, and our booking process is designed to be as simple as possible. We invite you to experience the difference.",
     ],
   },
   {
@@ -37,7 +37,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Everything you need to know about getting from King Abdulaziz International Airport to Makkah, including distance, travel time, costs, and the best transportation options.",
     category: "Transportation Tips",
-    author: "Marhaba Umrah Taxi Team",
+    author: "Burhan Umrah Taxi Team",
     date: "2025-08-10",
     readingTime: "6 min read",
     image:
@@ -47,7 +47,7 @@ export const blogPosts: BlogPost[] = [
       "There are several transportation options available at the airport. Taxis are available outside the arrivals terminal, but wait times can be long during peak Umrah season. Ride-hailing apps also operate, but finding a vehicle for a large family with luggage can be challenging.",
       "The most convenient option is to pre-book a private transfer. When you pre-book, your driver will be waiting for you at the arrivals area with a name sign. They will track your flight, so if you are delayed, they will adjust. This eliminates the stress of finding transportation after a long flight.",
       "When choosing a vehicle, consider the size of your group and the amount of luggage you have. A sedan is suitable for up to 4 passengers with 3 bags. For larger families, an SUV or van is more appropriate. Groups of 12 or more should consider a minibus.",
-      "The cost of a private transfer from Jeddah Airport to Makkah starts at around 150 SAR for a sedan. While this may be more expensive than a standard taxi, the convenience, comfort, and peace of mind are well worth the difference.",
+      "The cost of a private Toyota Camry transfer from Jeddah Airport to Makkah is 250 SAR. The convenience, comfort, and peace of mind make a pre-booked private transfer a strong choice.",
       "We recommend booking at least 24 hours in advance, especially during Ramadan and Hajj season when demand is high. With a pre-booked transfer, your journey to the holy city begins the moment you step out of the airport.",
     ],
   },
@@ -57,7 +57,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Comparing private taxi, bus, and train options for traveling from Makkah to Madinah, with pros and cons of each to help you decide.",
     category: "Transportation Tips",
-    author: "Marhaba Umrah Taxi Team",
+    author: "Burhan Umrah Taxi Team",
     date: "2025-08-05",
     readingTime: "7 min read",
     image:
@@ -77,7 +77,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "A practical guide to choosing the right vehicle and service for families traveling for Umrah, with tips on child seats, luggage, and comfort.",
     category: "Family Travel",
-    author: "Marhaba Umrah Taxi Team",
+    author: "Burhan Umrah Taxi Team",
     date: "2025-07-28",
     readingTime: "5 min read",
     image:
@@ -85,7 +85,7 @@ export const blogPosts: BlogPost[] = [
     content: [
       "Traveling for Umrah with family requires careful planning, especially when it comes to transportation. The right vehicle can make the difference between a comfortable journey and a stressful one.",
       "For families of 4 or fewer, a sedan like the Toyota Camry is usually sufficient. It offers comfortable seating and enough trunk space for a few suitcases. However, if you have young children who need car seats, make sure to request them when booking.",
-      "For families of 5 to 7, a premium SUV like the GMC Yukon is ideal. It offers three rows of seating, generous luggage space, and a higher ride that makes getting in and out easier for elderly family members.",
+      "For families of 5 to 7, a premium SUV like the GMC Yukon XL is ideal. It offers three rows of seating, generous luggage space, and a higher ride that makes getting in and out easier for elderly family members.",
       "For larger families of 8 to 12, a van like the Hyundai Staria or Toyota Hiace is the best choice. These vehicles offer individual seats, high roofs for comfort, and ample luggage capacity.",
       "When booking, consider the total amount of luggage you will carry. Pilgrims often return with additional items, so it is wise to choose a vehicle with more luggage capacity than you think you need.",
       "Also consider the needs of elderly family members. A vehicle with easy entry and exit, comfortable seating, and air conditioning is essential. Our drivers are experienced in assisting elderly passengers and are happy to help with luggage.",
@@ -98,7 +98,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Important tips and considerations before booking transportation for your Umrah trip, from pricing to vehicle selection and what to expect.",
     category: "Umrah Travel",
-    author: "Marhaba Umrah Taxi Team",
+    author: "Burhan Umrah Taxi Team",
     date: "2025-07-20",
     readingTime: "4 min read",
     image:
@@ -106,7 +106,7 @@ export const blogPosts: BlogPost[] = [
     content: [
       "Booking transportation for Umrah is straightforward, but there are a few things worth knowing to ensure a smooth experience.",
       "First, understand that prices are per vehicle, not per person. This means a group of 4 in a sedan pays the same as a single traveler in the same vehicle. For families and groups, this makes private transfers very cost-effective.",
-      "Second, always confirm whether the price includes all services. Some providers charge extra for airport meet-and-greet, flight tracking, or bottled water. At Marhaba Umrah Taxi Service, these are always included.",
+      "Second, always confirm whether the price includes all services. Some providers charge extra for airport meet-and-greet, flight tracking, or bottled water. At Burhan Umrah Taxi Service, these are always included.",
       "Third, consider the timing of your trip. During Ramadan and the Hajj season, demand is much higher and prices may increase. Book as early as possible during these periods.",
       "Fourth, make sure you provide accurate flight information when booking an airport pickup. This allows the company to track your flight and adjust for delays or early arrivals.",
       "Fifth, keep the driver's contact number handy. While our team will reach out to you, having the number ensures you can contact the driver directly if needed, especially in busy airport pickup areas.",
@@ -119,7 +119,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "An informative guide to the most significant historical and religious sites around Makkah that you can visit during your Umrah journey.",
     category: "Ziyarat",
-    author: "Marhaba Umrah Taxi Team",
+    author: "Burhan Umrah Taxi Team",
     date: "2025-07-15",
     readingTime: "6 min read",
     image:

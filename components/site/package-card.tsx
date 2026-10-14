@@ -61,7 +61,7 @@ export default function PackageCard({ pkg }: { pkg: Package }) {
 
         <div className="flex items-center justify-between pt-4 border-t border-border">
           <div>
-            <span className="text-xs text-muted-foreground">From</span>
+            <span className="text-xs text-muted-foreground">{pkg.priceLabel ?? "From"}</span>
             <div className="font-display font-bold text-2xl text-emerald">
               {pkg.startingPrice} <span className="text-sm font-normal">SAR</span>
             </div>
